@@ -1,18 +1,31 @@
-<!-- PROFILE GIF & TYPING BANNER -->
 <div align="center">
-  <img src="Gab.gif" width="180" alt="Jose Gabriel Lerum" />
-  <br><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+Programming+Repository!;Writing+logic%2C+building+the+future...;Structuring+clean+code+and+interfaces..." alt="Typing SVG" />
-  
-  <h1>Jose Gabriel Lerum</h1>
-  <p><b>BS IT • NU Clark</b> &nbsp;|&nbsp; 📍 Pampanga, Philippines &nbsp;|&nbsp; 💻 Intermediate Programming</p>
+
+  <!-- Profile Avatar -->
+  <img src="./Gab.gif" alt="Jose Gabriel Lerum" width="180" height="180" style="border-radius: 50%;" />
+
+  <!-- Animated Typing Header -->
+  <h1>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Jose+Gabriel+Lerum;BS+IT+%E2%80%A2+NU+Clark;Welcome+to+my+Programming+Repository!;Writing+logic%2C+building+the+future..." alt="Typing SVG" />
+  </h1>
+
+  <p>
+    📍 <b>Pampanga, Philippines</b> &nbsp;•&nbsp; 💻 <b>Intermediate Programming</b>
+  </p>
+
+  <!-- Live Interactive Portfolio Link (Update URL once GitHub Pages is enabled) -->
+  <p>
+    <a href="https://lerumgabriel.github.io/lerumgabriel/">
+      <img src="https://img.shields.io/badge/Launch_Interactive_Cyberpunk_Portfolio_(BGM_%26_Mini--Game)-0d1117?style=for-the-badge&logo=githubpages&logoColor=00e5ff" alt="Live Portfolio" />
+    </a>
+  </p>
+
 </div>
 
 ---
 
 ## 👋 About Me
 
-Hello! I'm **Jose Gabriel**, a first-year Information Technology student at NU Clark with a deep passion for coding and digital creation. When I'm not debugging or writing scripts, you can usually find me playing video games or diving into anime and manga.
+Hello! I'm **Jose Gabriel**, a first-year Information Technology student at **NU Clark** with a deep passion for coding and digital creation. When I'm not debugging or writing scripts, you can usually find me playing video games or diving into anime and manga.
 
 I am driven by a fascination with the future. My ultimate dream is to innovate technology and help transform our world—whether it's into a high-tech, sprawling **Cyberpunk** metropolis, or a sustainable, lush **Solarpunk** reality.
 
@@ -20,66 +33,33 @@ This repository serves as a centralized hub specifically for my **Intermediate P
 
 ---
 
+## ⚡ Current Stack
+
 <div align="center">
-  <h3>⚡ Current Stack</h3>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+
+  ![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=e8a03c)
+  ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58a6ff)
+  ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=ff7b5c)
+  ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00e5ff)
+
 </div>
 
 ---
 
-## 🚀 LERUM PROJECTS
-*Explore my Intermediate Programming coursework modules.*
+## 📂 JoseGabriel / LERUM PROJECTS
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📁 <a href="https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/MIDTERM">Labtask Midterm</a></h3>
-      <p>Midterm arrays, logic formulation, and early programming laboratory assignments.</p>
-      <p><sub><code>Coursework</code> • <a href="https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/MIDTERM">View Files ↗</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📁 <a href="https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/FINALS">Labtask Final</a></h3>
-      <p>Final programming requirements, advanced logic applications, and algorithms.</p>
-      <p><sub><code>Coursework</code> • <a href="https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/FINALS">View Files ↗</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💻 <a href="https://codechum.com/">Codechum</a></h3>
-      <p>Platform exercises, algorithm drills, and repetitive coding challenges.</p>
-      <p><sub><code>Practice</code> • <a href="./Codechum">View Files ↗</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="./Lesson-and-practice-codes">Lesson and practice codes</a></h3>
-      <p>Self-study materials, lecture notes, and scratchpad codes for Java arrays.</p>
-      <p><sub><code>Notes</code> • <a href="./Lesson-and-practice-codes">View Files ↗</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>⚡ <a href="./Free-folder">Free folder</a></h3>
-      <p>Miscellaneous scripts, testing environments, and experimental code pieces.</p>
-      <p><sub><code>Experiments</code> • <a href="./Free-folder">View Files ↗</a></sub></p>
-    </td>
-  </tr>
-</table>
+Explore my Intermediate Programming coursework modules and scratchpads:
+
+| Module | Description | Category | Link |
+| :--- | :--- | :---: | :---: |
+| **📁 Labtask Midterm** | Midterm arrays, logic formulation, and early programming laboratory assignments. | `Coursework` | [View Files ↗](https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/MIDTERM) |
+| **📁 Labtask Final** | Final programming requirements, advanced logic applications, and algorithms. | `Coursework` | [View Files ↗](https://github.com/lerumgabriel/lerumgabriel/tree/main/LABTASK/FINALS) |
+| **💻 Codechum** | Platform exercises, algorithm drills, and repetitive coding challenges. | `Practice` | [Open Platform ↗](https://national-u.codechum.com/student/classes?loader=true) |
+| **📚 Lesson & Practice** | Self-study materials, lecture notes, and scratchpad codes for Java arrays. | `Notes` | [View Files ↗](#) |
+| **⚡ Free Folder** | Miscellaneous scripts, testing environments, experimental code, and outside projects. | `Experiments` | [View Files ↗](#) |
 
 ---
 
 <div align="center">
-  <h3>📞 Connect With Me</h3>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="35" alt="Facebook" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" alt="Instagram" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:9d00ff,100:ff007f&height=100&section=footer" width="100%" />
 </div>
